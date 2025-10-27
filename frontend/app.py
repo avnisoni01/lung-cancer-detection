@@ -75,3 +75,7 @@ st.markdown("""
 - Binary classification: Normal vs Cancer.  
 - Upload any CT scan and click **Predict** to see the result with confidence.
 """)
+
+
+# Load the trained model
+model = load_model("lung_cancer_model.h5")
