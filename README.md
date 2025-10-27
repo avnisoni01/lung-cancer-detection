@@ -4,7 +4,7 @@
 
 
 
-\## 📘 Overview
+\## Overview
 
 This project uses a Convolutional Neural Network (CNN) built in Python with TensorFlow to detect lung cancer from CT scan images. It aims to help in early-stage detection and support radiologists through AI-based predictions.
 
@@ -14,7 +14,7 @@ This project uses a Convolutional Neural Network (CNN) built in Python with Tens
 
 
 
-\## 🧠 Dataset
+\## Dataset
 
 \- The dataset is \*\*not uploaded to GitHub\*\* due to large file size (~439 MB).
 
@@ -30,7 +30,7 @@ This project uses a Convolutional Neural Network (CNN) built in Python with Tens
 
 
 
-\## ⚙️ Features
+\## Features
 
 \- Preprocessing: normalization and image augmentation.
 
@@ -56,7 +56,7 @@ This project uses a Convolutional Neural Network (CNN) built in Python with Tens
 
 
 
-\## 🚀 How to Run
+\## How to Run
 
 1\. Clone this repository:
 
@@ -78,7 +78,7 @@ pip install -r requirements.txt
 
 
 
-\## 🧩 Technologies Used
+\## Technologies Used
 
 \- \*\*Programming:\*\* Python  
 
@@ -94,7 +94,7 @@ pip install -r requirements.txt
 
 
 
-\## 📊 Evaluation
+\## Evaluation
 
 The model was evaluated on validation data and achieved \*\*high precision\*\* and \*\*balanced accuracy\*\* across cancer stages.
 
@@ -104,7 +104,7 @@ The model was evaluated on validation data and achieved \*\*high precision\*\* a
 
 
 
-\## 🧾 License
+\## License
 
 This project is open-source under the \*\*MIT License\*\*.
 
